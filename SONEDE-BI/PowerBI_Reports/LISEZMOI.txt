@@ -1,0 +1,5 @@
+SONEDE BI - Rapports Power BI
+=============================
+SONEDE_BI.pbix  : rapport complet (5 pages + modèle importé), à ouvrir directement dans Power BI Desktop.
+SONEDE_BI.pbip  : même rapport au format projet (dossiers .Report et .SemanticModel, lisibles en texte).
+Source des données : base SQL Server SONEDE_DW (localhost). Pour actualiser : Accueil > Actualiser.
